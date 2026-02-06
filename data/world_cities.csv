@@ -1,0 +1,31 @@
+city,country,population,latitude,longitude,timezone
+Tokyo,Japan,13960000,35.6762,139.6503,Asia/Tokyo
+Delhi,India,11030000,28.7041,77.1025,Asia/Kolkata
+Shanghai,China,24870000,31.2304,121.4737,Asia/Shanghai
+São Paulo,Brazil,12330000,-23.5505,-46.6333,America/Sao_Paulo
+Mexico City,Mexico,9210000,19.4326,-99.1332,America/Mexico_City
+Cairo,Egypt,9540000,30.0444,31.2357,Africa/Cairo
+Mumbai,India,12440000,19.0760,72.8777,Asia/Kolkata
+Beijing,China,21540000,39.9042,116.4074,Asia/Shanghai
+Dhaka,Bangladesh,8906000,23.8103,90.4125,Asia/Dhaka
+Osaka,Japan,2750000,34.6937,135.5023,Asia/Tokyo
+New York,United States,8336000,40.7128,-74.0060,America/New_York
+Karachi,Pakistan,14910000,24.8607,67.0011,Asia/Karachi
+Buenos Aires,Argentina,3075000,-34.6037,-58.3816,America/Argentina/Buenos_Aires
+Istanbul,Turkey,15460000,41.0082,28.9784,Europe/Istanbul
+Lagos,Nigeria,15400000,6.5244,3.3792,Africa/Lagos
+Kinshasa,DR Congo,14340000,-4.4419,15.2663,Africa/Kinshasa
+Manila,Philippines,1780000,14.5995,120.9842,Asia/Manila
+Rio de Janeiro,Brazil,6748000,-22.9068,-43.1729,America/Sao_Paulo
+Guangzhou,China,18680000,23.1291,113.2644,Asia/Shanghai
+Moscow,Russia,12540000,55.7558,37.6173,Europe/Moscow
+London,United Kingdom,8982000,51.5074,-0.1278,Europe/London
+Paris,France,2161000,48.8566,2.3522,Europe/Paris
+Bangkok,Thailand,10540000,13.7563,100.5018,Asia/Bangkok
+Seoul,South Korea,9776000,37.5665,126.9780,Asia/Seoul
+Lima,Peru,10880000,-12.0464,-77.0428,America/Lima
+Nairobi,Kenya,4397000,-1.2921,36.8219,Africa/Nairobi
+Berlin,Germany,3645000,52.5200,13.4050,Europe/Berlin
+Sydney,Australia,5312000,-33.8688,151.2093,Australia/Sydney
+Toronto,Canada,2930000,43.6532,-79.3832,America/Toronto
+Singapore,Singapore,5850000,1.3521,103.8198,Asia/Singapore
